@@ -26,7 +26,7 @@ The public release will include:
 
 ## Access
 
-The dataset files are available at: https://huggingface.co/datasets/badri999/syn-hdd-seg/tree/main
+The dataset files are available at: 
 
 This README will be updated with:
 
